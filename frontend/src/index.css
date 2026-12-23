@@ -1,0 +1,70 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #281D35;
+  background: #F8F5FA;
+
+  --bg: #F8F5FA;
+  --surface: #FFFFFF;
+  --surface-soft: #F1EBF5;
+  --text: #281D35;
+  --text-muted: #81758B;
+  --primary: #A66AD9;
+  --primary-hover: #9255C7;
+  --accent: #E58A9A;
+  --success: #42A982;
+  --border: #E9E1ED;
+  --shadow: 0 8px 30px rgba(40, 29, 53, 0.06);
+}
+
+[data-theme="dark"] {
+  color: #F8F5FA;
+  background: #191321;
+
+  --bg: #191321;
+  --surface: #241C2E;
+  --surface-soft: #30253C;
+  --text: #F8F5FA;
+  --text-muted: #B7A9C2;
+  --primary: #B783E5;
+  --primary-hover: #C69AE9;
+  --accent: #E99AAA;
+  --success: #65C99B;
+  --border: #3B3047;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #A66AD9;
+  color: white;
+}

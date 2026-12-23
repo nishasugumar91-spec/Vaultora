@@ -1,0 +1,414 @@
+
+.warranties-page {
+    width: 100%;
+    animation: warrantyFadeIn 0.35s ease;
+}
+
+@keyframes warrantyFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.warranties-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.warranty-eyebrow {
+    color: #a17b91;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.warranties-header h1 {
+    margin: 8px 0;
+    color: #29252a;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.warranties-header p {
+    color: #89838a;
+    font-size: 14px;
+    margin: 0;
+}
+
+.warranty-total {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: #f5edf2;
+    color: #956d85;
+    padding: 16px 20px;
+    border-radius: 14px;
+}
+
+.warranty-total strong {
+    display: block;
+    font-size: 23px;
+    color: #463641;
+}
+
+.warranty-total span {
+    display: block;
+    font-size: 11px;
+    color: #897b85;
+}
+
+.warranty-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.warranty-card {
+    background: #ffffff;
+    border: 1px solid #eee9ed;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 4px 18px rgba(45, 35, 43, 0.035);
+}
+
+.warranty-card-main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.warranty-product-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #f5edf2;
+    color: #9a7189;
+}
+
+.warranty-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.warranty-product-info h3 {
+    color: #302a30;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.warranty-product-info > p {
+    color: #918a91;
+    font-size: 12px;
+    margin: 0 0 10px;
+}
+
+.warranty-expiry {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #777078;
+    font-size: 12px;
+}
+
+.warranty-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.warranty-status.active {
+    color: #31845c;
+    background: #e9f6ee;
+}
+
+.warranty-status.expired {
+    color: #bd5353;
+    background: #fceeee;
+}
+
+.warranty-status.expiring {
+    color: #b17a27;
+    background: #fff5df;
+}
+
+.warranty-status.upcoming {
+    color: #5275ad;
+    background: #edf3ff;
+}
+
+.warranty-status.unknown {
+    color: #777078;
+    background: #f0eef0;
+}
+
+.warranty-card-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #f0edf0;
+}
+
+.warranty-card-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.renew-button {
+    background: #98758b;
+    color: white;
+    border: 1px solid #98758b;
+}
+
+.renew-button:hover {
+    background: #806176;
+}
+
+.renew-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.history-button {
+    background: #ffffff;
+    color: #756773;
+    border: 1px solid #e8dfe6;
+}
+
+.history-button:hover {
+    background: #f8f3f6;
+}
+
+.renewal-form {
+    margin-top: 18px;
+    padding: 20px;
+    background: #faf7f9;
+    border: 1px solid #eee5eb;
+    border-radius: 12px;
+}
+
+.renewal-form h4,
+.renewal-history h4 {
+    margin: 0 0 16px;
+    color: #40333d;
+    font-size: 15px;
+}
+
+.renewal-form label {
+    display: block;
+    margin: 13px 0 7px;
+    color: #6f626c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.renewal-form input,
+.renewal-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #e4dbe2;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #393139;
+    font: inherit;
+    font-size: 13px;
+}
+
+.renewal-form input:focus,
+.renewal-form textarea:focus {
+    border-color: #a17b91;
+    box-shadow: 0 0 0 3px rgba(161, 123, 145, 0.1);
+}
+
+.submit-renewal {
+    margin-top: 16px;
+    padding: 11px 18px;
+    background: #98758b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-renewal:hover {
+    background: #806176;
+}
+
+.submit-renewal:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.renewal-history {
+    margin-top: 18px;
+    padding: 20px;
+    background: #faf8fa;
+    border-radius: 12px;
+}
+
+.history-item {
+    display: flex;
+    gap: 12px;
+    padding: 13px 0;
+    border-top: 1px solid #eee8ed;
+    color: #56856a;
+}
+
+.history-item > div {
+    color: #514751;
+}
+
+.history-item strong {
+    font-size: 13px;
+}
+
+.history-item p {
+    margin: 5px 0 0;
+    color: #928992;
+    font-size: 12px;
+}
+
+.warranty-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    padding: 13px 15px;
+    background: #fff5e8;
+    color: #94652a;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.warranty-message button {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.warranty-empty,
+.warranty-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 20px;
+    text-align: center;
+    color: #98758b;
+}
+
+.warranty-empty h3 {
+    color: #393139;
+    margin-bottom: 5px;
+}
+
+.warranty-empty p,
+.warranty-loading p {
+    color: #918a91;
+    font-size: 13px;
+}
+
+.spin {
+    animation: warrantySpin 1s linear infinite;
+}
+
+@keyframes warrantySpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 650px) {
+    .warranties-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .warranty-card-main {
+        flex-wrap: wrap;
+    }
+
+    .warranty-status {
+        margin-left: 64px;
+    }
+
+    .warranty-card-actions {
+        flex-direction: column;
+    }
+
+    .warranty-card-actions button {
+        width: 100%;
+    }
+}
+
+.renewal-form > p {
+    color: var(--text-secondary, #888293);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.renewal-form > input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px dashed #9873d5;
+    border-radius: 10px;
+    background: #faf8fc;
+    font-size: 13px;
+}
+
+.renewal-form > small {
+    display: block;
+    color: var(--text-secondary, #888293);
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.renewal-pending {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 9px;
+    background: #fff7e8;
+    color: #9a681b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ocr-result > small {
+    margin-top: 12px;
+    line-height: 1.6;
+}

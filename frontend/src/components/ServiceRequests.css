@@ -1,0 +1,167 @@
+
+/* SERVICE REQUEST LIST */
+
+.service-list-heading {
+  margin-bottom: 18px;
+}
+
+.service-list-heading h2 {
+  margin: 0 0 5px;
+  font-size: 21px;
+}
+
+.service-list-heading p {
+  margin: 0;
+  color: var(--text-muted, #777);
+  font-size: 13px;
+}
+
+.service-request-card {
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.service-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.service-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.service-product-info h3 {
+  margin: 0 0 5px;
+}
+
+.service-product-info p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted, #777);
+}
+
+.service-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.service-status.submitted {
+  background: #fff4df;
+  color: #a66a00;
+}
+
+.service-status.in-progress {
+  background: #eaf2ff;
+  color: #2861b5;
+}
+
+.service-status.resolved {
+  background: #e6f7ed;
+  color: #21834b;
+}
+
+.service-status.rejected {
+  background: #feecec;
+  color: #c03939;
+}
+
+/* ISSUE DETAILS */
+
+.service-issue-details {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--background, #f8f8f8);
+}
+
+.service-issue-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+}
+
+.service-issue-title svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.service-issue-title h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.service-issue-details > p {
+  margin: 0;
+  color: var(--text-muted, #666);
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+.service-card-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border, #eee);
+}
+
+.service-card-footer span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-muted, #777);
+}
+
+.service-resolved-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 13px;
+  color: #21834b;
+  font-size: 13px;
+}
+
+/* EMPTY AND LOADING STATES */
+
+.service-message {
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-message p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .service-card-top {
+    flex-wrap: wrap;
+  }
+
+  .service-status {
+    margin-left: auto;
+  }
+
+  .service-card-footer {
+    flex-direction: column;
+  }
+}
