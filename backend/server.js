@@ -11,15 +11,19 @@ const {
 
 const app = express();
 
-// MIDDLEWARE
+// CORS CONFIGURATION
+const allowedOrigins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    process.env.FRONTEND_URL
+].filter(Boolean);
+
 app.use(cors({
-    origin: [
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    origin: allowedOrigins,
     credentials: true
 }));
 
+// MIDDLEWARE
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -40,7 +44,7 @@ app.use("/api/warranty-renewals", warrantyRenewalRoutes);
 app.use("/api/notifications", notificationRoutes);
 app.use("/api/services", serviceRoutes);
 
-// HEALTH CHECK
+// ROOT ROUTE
 app.get("/", (req, res) => {
     res.status(200).json({
         success: true,
@@ -49,6 +53,7 @@ app.get("/", (req, res) => {
     });
 });
 
+// HEALTH CHECK
 app.get("/api/health", (req, res) => {
     res.status(200).json({
         success: true,
@@ -82,11 +87,11 @@ async function startServer() {
 
     try {
         if (!process.env.JWT_SECRET) {
-            throw new Error("JWT_SECRET is missing in the .env file.");
+            throw new Error("JWT_SECRET is missing.");
         }
 
         connection = await db.getConnection();
-        console.log("MySQL connected successfully!");
+        console.log("TiDB connected successfully!");
 
         connection.release();
         connection = null;
@@ -96,8 +101,7 @@ async function startServer() {
             console.log("       VAULTORA BACKEND");
             console.log("----------------------------------");
             console.log(`Server running on port ${PORT}`);
-            console.log(`API: http://localhost:${PORT}/api`);
-            console.log(`Health: http://localhost:${PORT}/api/health`);
+            console.log(`Health: /api/health`);
             console.log("----------------------------------");
 
             // START WARRANTY EMAIL SCHEDULER
